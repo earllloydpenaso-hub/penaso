@@ -4,9 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
- 
- <!-- Google Search Console Verification -->
-    <meta name="google-site-verification" content="google7e365b3f542bee2b.html" />
+
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="google7e365b3f542bee2b.html">
+
+    <meta name="theme-color" content="#0b0b0f">
 
     <title>Earl Penaso | Personal Portfolio</title>
 
@@ -14,8 +16,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
@@ -27,8 +31,6 @@
     <header>
         <nav class="navbar">
 
-            </a>
-
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
@@ -36,7 +38,26 @@
                 <li><a href="#projects">Projects</a></li>
             </ul>
 
-            <a href="#contact" class="nav-button">Let's Talk</a>
+            <!-- Navigation Buttons -->
+            <div class="nav-actions">
+
+                <a href="#contact" class="nav-button">
+                    Let's Talk
+                </a>
+
+                <!-- Light and Dark Mode Button -->
+                <button
+                    id="theme-toggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Switch to light mode"
+                    title="Switch theme"
+                >
+                    <span class="theme-icon" id="theme-icon">☀️</span>
+                    <span class="theme-label" id="theme-label">Dark</span>
+                </button>
+
+            </div>
 
         </nav>
     </header>
@@ -64,6 +85,7 @@
             </p>
 
             <div class="hero-buttons">
+
                 <a href="#projects" class="primary-button">
                     View My Projects
                 </a>
@@ -71,6 +93,7 @@
                 <a href="#about" class="secondary-button">
                     More About Me
                 </a>
+
             </div>
 
         </div>
@@ -80,45 +103,47 @@
         </div>
 
     </section>
-  
-<!-- About Section -->
-<section id="about" class="about">
 
-    <p class="section-label">GET TO KNOW ME</p>
 
-    <h2>About <span>Me</span></h2>
+    <!-- About Section -->
+    <section id="about" class="about">
 
-    <div class="about-content">
+        <p class="section-label">GET TO KNOW ME</p>
 
-        <p>
-            Hello! I'm Earl Lloyd Baltero Penaso, I'm a Holy Crossian.
-        </p>
+        <h2>About <span>Me</span></h2>
 
-        <p>
-            I graduated from Filamer Christian University
-            in Roxas City, Capiz.
-        </p>
+        <div class="about-content">
 
-        <p>
-            I live in Barangay Miranda Babak Island Garden
-            City of Samal. Purok 6 kilid sa Little Zion kanang
-            blue nga atop amoa nanang balay.
-        </p>
+            <p>
+                Hello! I'm Earl Lloyd Baltero Penaso, I'm a Holy Crossian.
+            </p>
 
-        <p>
-            2006 diay ko gipanganak katung November 26, karong
-            tuiga 2026 kay mag baynte nako. Wala pako kabalo sakong
-            plano sa kinabuhi pero naa nakoy goal.
-        </p>
+            <p>
+                I graduated from Filamer Christian University
+                in Roxas City, Capiz.
+            </p>
 
-        <p>
-            The Goal: My goal is to become a skilled professional
-            hacker and hack big companies in the future.
-        </p>
+            <p>
+                I live in Barangay Miranda Babak Island Garden
+                City of Samal. Purok 6 kilid sa Little Zion kanang
+                blue nga atop amoa nanang balay.
+            </p>
 
-    </div>
+            <p>
+                2006 diay ko gipanganak katung November 26, karong
+                tuiga 2026 kay mag baynte nako. Wala pako kabalo sakong
+                plano sa kinabuhi pero naa nakoy goal.
+            </p>
 
-</section>
+            <p>
+                The Goal: My goal is to become a skilled professional
+                hacker and hack big companies in the future.
+            </p>
+
+        </div>
+
+    </section>
+
 
     <!-- Skills Section -->
     <section id="skills" class="skills">
@@ -192,7 +217,6 @@
 
             </div>
 
-
             <div class="project-card">
 
                 <h3>Personal Portfolio</h3>
@@ -211,44 +235,48 @@
     </section>
 
 
-    
-<!-- Contact Section -->
-<section id="contact" class="contact">
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
 
-    <p class="section-label">LET'S CONNECT</p>
+        <p class="section-label">LET'S CONNECT</p>
 
-    <h2>Get In <span>Touch</span></h2>
+        <h2>Get In <span>Touch</span></h2>
 
-    <p class="contact-description">
-        Any concerns?
-        I'd love to hear from you!
-    </p>
+        <p class="contact-description">
+            Any concerns?
+            I'd love to hear from you!
+        </p>
 
-    <div class="contact-buttons">
+        <div class="contact-buttons">
 
-        <a href="earllloyd.penaso@hcdc.edu.ph"
-           class="primary-button">
-            Email Me
-        </a>
+            <a
+                href="mailto:earllloyd.penaso@hcdc.edu.ph"
+                class="primary-button"
+            >
+                Email Me
+            </a>
 
-        <a href="https://github.com/earllloydpenaso-hub"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="secondary-button">
-            GitHub
-        </a>
+            <a
+                href="https://github.com/earllloydpenaso-hub"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="secondary-button"
+            >
+                GitHub
+            </a>
 
-        <a href="https://www.facebook.com/rstrct.06/"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="secondary-button">
-            Facebook
-        </a>
+            <a
+                href="https://www.facebook.com/rstrct.06/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="secondary-button"
+            >
+                Facebook
+            </a>
 
-    </div>
+        </div>
 
-</section>
-
+    </section>
 
 
     <!-- Footer -->
