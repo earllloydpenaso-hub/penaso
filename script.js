@@ -1,95 +1,173 @@
-document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", () => {
 
-    // LIGHT AND DARK MODE
-    const themeToggle = document.getElementById("theme-toggle");
-    const themeIcon = document.getElementById("theme-icon");
-    const themeLabel = document.getElementById("theme-label");
+  const themeToggle = document.getElementById("theme-toggle");
+  const themeIcon = document.getElementById("theme-icon");
+  const themeLabel = document.getElementById("theme-label");
+  const navbar = document.querySelector(".navbar");
 
-    // Load the saved theme
-    const savedTheme = localStorage.getItem("portfolio-theme");
+  // PROFESSIONAL SVG SUN ICON
+  const sunIcon = `
+    <svg viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" stroke-width="1.8"
+      stroke-linecap="round" stroke-linejoin="round"
+      aria-hidden="true">
+      <circle cx="12" cy="12" r="4"></circle>
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42
+      M17.65 17.65l1.42 1.42M2 12h2M20 12h2
+      M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42">
+      </path>
+    </svg>`;
 
-    if (savedTheme === "light") {
-        document.body.classList.add("light-mode");
+  // PROFESSIONAL SVG MOON ICON
+  const moonIcon = `
+    <svg viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" stroke-width="1.8"
+      stroke-linecap="round" stroke-linejoin="round"
+      aria-hidden="true">
+      <path d="M20.5 14.2A8.5 8.5 0 0 1
+      9.8 3.5 8.7 8.7 0 1 0 20.5 14.2Z">
+      </path>
+    </svg>`;
+
+  // APPLY THEME
+  function applyTheme(theme) {
+
+    const isLight = theme === "light";
+
+    document.body.classList.toggle("light-mode", isLight);
+
+    if (themeIcon) {
+      themeIcon.innerHTML = isLight ? moonIcon : sunIcon;
     }
 
-    // Update the theme button
-    function updateThemeButton() {
-        const isLightMode =
-            document.body.classList.contains("light-mode");
-
-        if (themeIcon && themeLabel && themeToggle) {
-            themeIcon.textContent = isLightMode ? "🌙" : "☀️";
-            themeLabel.textContent = isLightMode ? "Light" : "Dark";
-
-            themeToggle.setAttribute(
-                "aria-label",
-                isLightMode
-                    ? "Switch to dark mode"
-                    : "Switch to light mode"
-            );
-        }
+    if (themeLabel) {
+      themeLabel.textContent = isLight ? "Light" : "Dark";
     }
 
-    // Toggle between themes
     if (themeToggle) {
-        themeToggle.addEventListener("click", function () {
-
-            document.body.classList.toggle("light-mode");
-
-            const isLightMode =
-                document.body.classList.contains("light-mode");
-
-            localStorage.setItem(
-                "portfolio-theme",
-                isLightMode ? "light" : "dark"
-            );
-
-            updateThemeButton();
-        });
+      themeToggle.setAttribute(
+        "aria-label",
+        isLight
+          ? "Switch to dark mode"
+          : "Switch to light mode"
+      );
     }
 
-    updateThemeButton();
+    const themeColor = document.querySelector(
+      'meta[name="theme-color"]'
+    );
 
+    if (themeColor) {
+      themeColor.setAttribute(
+        "content",
+        isLight ? "#f5f7fa" : "#101b2b"
+      );
+    }
+  }
 
-    // SCROLL REVEAL ANIMATION
-    const revealElements = document.querySelectorAll(
-        ".hero-content, .hero-image, .about, .skills, .projects, .contact, .skill-card, .project-card"
+  // LOAD SAVED THEME
+  let savedTheme = "dark";
+
+  try {
+    savedTheme = localStorage.getItem("portfolio-theme") || "dark";
+  } catch (error) {
+    // Continue using the default theme.
+  }
+
+  applyTheme(savedTheme);
+
+  // TOGGLE DARK AND LIGHT MODE
+  if (themeToggle) {
+
+    themeToggle.addEventListener("click", () => {
+
+      const nextTheme =
+        document.body.classList.contains("light-mode")
+          ? "dark"
+          : "light";
+
+      applyTheme(nextTheme);
+
+      try {
+        localStorage.setItem("portfolio-theme", nextTheme);
+      } catch (error) {
+        // Theme switching still works for this session.
+      }
+
+    });
+
+  }
+
+  // SCROLL REVEAL ANIMATION
+  const revealElements = document.querySelectorAll(
+    ".hero-content, .hero-panel, .section-label, " +
+    ".section-heading, .about-intro, .about-content, " +
+    ".skill-card, .project-card, .resume-sheet"
+  );
+
+  if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver(
+      (entries, currentObserver) => {
+
+        entries.forEach((entry) => {
+
+          if (entry.isIntersecting) {
+
+            entry.target.classList.add("active");
+
+            currentObserver.unobserve(entry.target);
+
+          }
+
+        });
+
+      },
+      {
+        threshold: 0.12
+      }
     );
 
     revealElements.forEach((element, index) => {
-        element.classList.add("reveal");
 
-        if (
-            element.classList.contains("skill-card") ||
-            element.classList.contains("project-card")
-        ) {
-            element.style.transitionDelay = `${(index % 3) * 100}ms`;
-        }
+      element.classList.add("reveal");
+
+      if (
+        element.classList.contains("skill-card") ||
+        element.classList.contains("project-card")
+      ) {
+
+        element.style.transitionDelay =
+          `${(index % 3) * 80}ms`;
+
+      }
+
+      observer.observe(element);
+
     });
 
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("active");
-                observer.unobserve(entry.target);
-            }
-        });
-    }, {
-        threshold: 0.15
-    });
+  }
 
-    revealElements.forEach((element) => {
-        observer.observe(element);
-    });
-
-
-    // NAVBAR SCROLL EFFECT
-    const navbar = document.querySelector(".navbar");
+  // NAVBAR SCROLL EFFECT
+  function updateNavbar() {
 
     if (navbar) {
-        window.addEventListener("scroll", function () {
-            navbar.classList.toggle("scrolled", window.scrollY > 50);
-        });
+
+      navbar.classList.toggle(
+        "scrolled",
+        window.scrollY > 30
+      );
+
     }
+
+  }
+
+  updateNavbar();
+
+  window.addEventListener(
+    "scroll",
+    updateNavbar,
+    { passive: true }
+  );
 
 });
