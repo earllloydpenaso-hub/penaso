@@ -585,7 +585,18 @@ footer,
 }
 
 .theme-icon {
-    font-size: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+}
+
+.theme-icon svg {
+    width: 20px;
+    height: 20px;
+    display: block;
+}
 }
 
 .theme-label {
