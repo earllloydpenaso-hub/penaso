@@ -1,339 +1,299 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#14243a">
-  <meta name="description" content="Earl Penaso's personal portfolio, projects, skills, and contact information.">
-  <title>Earl Penaso | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="google7e365b3f542bee2b.html">
+
+    <meta name="theme-color" content="#0b0b0f">
+
+    <title>Earl Penaso | Personal Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header class="site-header">
-    <nav class="navbar container" aria-label="Main navigation">
-      <a class="logo" href="#home">EP<span>.</span></a>
 
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
 
-      <div class="nav-actions">
-        <a href="#contact" class="nav-button">Let's Talk</a>
-        <button id="theme-toggle" class="theme-toggle" type="button"
-          aria-label="Switch to light mode" title="Switch theme">
-          <span class="theme-icon" id="theme-icon" aria-hidden="true"></span>
-          <span class="theme-label" id="theme-label">Dark</span>
-        </button>
-      </div>
-    </nav>
-  </header>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+            </ul>
 
-  <main>
-    <!-- HOME -->
-    <section id="home" class="hero container">
-      <div class="hero-content">
-        <p class="eyebrow"><span class="eyebrow-line"></span> HELLO, WELCOME TO MY PORTFOLIO</p>
-        <p class="hero-kicker">ASPIRING WEB DEVELOPER</p>
+            <!-- Navigation Buttons -->
+            <div class="nav-actions">
 
-        <h1>I'm Earl <span>Penaso.</span></h1>
+                <a href="#contact" class="nav-button">
+                    Let's Talk
+                </a>
 
-        <h2 class="hero-subtitle">
-          I enjoy building useful digital experiences.
-        </h2>
+                <!-- Light and Dark Mode Button -->
+                <button
+                    id="theme-toggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Switch to light mode"
+                    title="Switch theme"
+                >
+                    <span class="theme-icon" id="theme-icon">☀️</span>
+                    <span class="theme-label" id="theme-label">Dark</span>
+                </button>
 
-        <p class="hero-description">
-          I am passionate about programming, technology, and creating clear,
-          user-friendly websites and applications. I am continuously learning
-          and developing my skills through hands-on projects.
-        </p>
+            </div>
 
-        <div class="hero-buttons">
-          <a href="#projects" class="primary-button">View My Projects</a>
-          <a href="#resume" class="secondary-button">Explore My Resume</a>
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="greeting">
+                HELLO, WELCOME TO MY PORTFOLIO
+            </p>
+
+            <h1>
+                I'm <span>Earl Penaso</span>
+                <br>
+                A Future Website Developer
+            </h1>
+
+            <p class="hero-description">
+                Ako po si Earl passionate about
+                programming, technology, and creating digital experiences.
+                I'm continuously learning and improving my skills.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="primary-button">
+                    View My Projects
+                </a>
+
+                <a href="#about" class="secondary-button">
+                    More About Me
+                    
+               <a href="Earl_Penaso_Resume.pdf"
+   class="secondary-button"
+   target="_blank"
+   rel="noopener noreferrer">
+    View Resume
+</a>
+            </div>
+
         </div>
 
-        <div class="hero-note">
-          <span class="status-dot"></span>
-          Currently learning and building projects
-        </div>
-      </div>
-
-      <!-- Text-based profile card; no photograph -->
-      <aside class="hero-panel" aria-label="Portfolio introduction">
-        <div class="panel-topline">
-          <span>PERSONAL PROFILE</span>
-          <span class="panel-mark">EP</span>
+        <div class="hero-image">
+            <img src="profile.jpg" alt="Earl Penaso">
         </div>
 
-        <div class="panel-monogram">EP<span>.</span></div>
-        <p class="panel-name">Earl Penaso</p>
-        <p class="panel-role">Aspiring Developer</p>
-
-        <div class="panel-divider"></div>
-
-        <div class="panel-detail">
-          <span>FOCUS</span>
-          <strong>Web Development · Programming</strong>
-        </div>
-
-        <div class="panel-detail">
-          <span>INTEREST</span>
-          <strong>Technology · Cybersecurity</strong>
-        </div>
-      </aside>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about" class="section section-alt">
-      <div class="container">
+
+    <!-- About Section -->
+    <section id="about" class="about">
+
         <p class="section-label">GET TO KNOW ME</p>
-        <h2 class="section-heading">About <span>Me</span></h2>
 
-        <div class="about-layout">
-          <div class="about-intro">
-            <h3>A curious learner with an interest in technology.</h3>
-          </div>
+        <h2>About <span>Me</span></h2>
 
-          <div class="about-content">
+        <div class="about-content">
+
             <p>
-              Hello! I'm Earl Lloyd Baltero Penaso, a Holy Crossian and an
-              aspiring developer with an interest in programming and technology.
+                Hello! I'm Earl Lloyd Baltero Penaso, I'm a Holy Crossian.
             </p>
 
             <p>
-              I graduated from Filamer Christian University in Roxas City, Capiz.
-              I enjoy learning how digital products are built and improving my
-              skills through practical projects.
+                I graduated from Filamer Christian University
+                in Roxas City, Capiz.
             </p>
 
             <p>
-              My long-term goal is to develop strong skills in software
-              development and cybersecurity, with an emphasis on ethical and
-              responsible use of technology.
+                I live in Barangay Miranda Babak Island Garden
+                City of Samal. Purok 6 kilid sa Little Zion kanang
+                blue nga atop amoa nanang balay.
             </p>
-          </div>
+
+            <p>
+                2006 diay ko gipanganak katung November 26, karong
+                tuiga 2026 kay mag baynte nako. Wala pako kabalo sakong
+                plano sa kinabuhi pero naa nakoy goal.
+            </p>
+
+            <p>
+                The Goal: My goal is to become a skilled professional
+                hacker and hack big companies in the future.
+            </p>
+
         </div>
-      </div>
+
     </section>
 
-    <!-- SKILLS -->
-    <section id="skills" class="section">
-      <div class="container">
-        <p class="section-label">WHAT I'M LEARNING</p>
-        <h2 class="section-heading">Skills &amp; <span>Tools</span></h2>
 
-        <p class="section-description">
-          Technologies and areas I am currently exploring and developing.
-        </p>
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
 
-        <div class="skills-grid">
-          <article class="skill-card">
-            <span class="skill-number">01</span>
-            <h3>HTML</h3>
-            <p>Structuring accessible web pages.</p>
-          </article>
+        <div class="container">
 
-          <article class="skill-card">
-            <span class="skill-number">02</span>
-            <h3>CSS</h3>
-            <p>Creating responsive and consistent layouts.</p>
-          </article>
+            <h2>My <span>Skills</span></h2>
 
-          <article class="skill-card">
-            <span class="skill-number">03</span>
-            <h3>Java</h3>
-            <p>Learning object-oriented programming and Android development.</p>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-number">04</span>
-            <h3>C++</h3>
-            <p>Practicing programming fundamentals and problem solving.</p>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-number">05</span>
-            <h3>JavaScript</h3>
-            <p>Learning to add interaction to web pages.</p>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-number">06</span>
-            <h3>Cybersecurity</h3>
-            <p>Exploring security concepts and ethical practices.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <p class="section-label">SELECTED WORK</p>
-        <h2 class="section-heading">Featured <span>Projects</span></h2>
-
-        <p class="section-description">
-          A selection of projects that reflect my learning and development.
-        </p>
-
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-meta">
-              <span>01 / ANDROID</span>
-              <span>JAVA</span>
-            </div>
-
-            <h3>Lucky Crate</h3>
-
-            <p>
-              An Android application featuring user registration, login,
-              and authentication using Firebase.
+            <p class="skills-description">
+                A combination of technical skills and my unique personality.
             </p>
 
-            <div class="project-tags">
-              <span>Java</span>
-              <span>Android Studio</span>
-              <span>Firebase</span>
+            <div class="skills-container">
+
+                <div class="skill-card">
+                    <h3>HTML</h3>
+                    <p>Learning Web Structure</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>CSS</h3>
+                    <p>Learning Web Design</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Java</h3>
+                    <p>Learning Programming</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>C++</h3>
+                    <p>Learning Problem Solving</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Sleep</h3>
+                    <p>Professional Napper</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Humor</h3>
+                    <p>I have Dark Humor</p>
+                </div>
+
             </div>
-          </article>
 
-          <article class="project-card">
-            <div class="project-meta">
-              <span>02 / WEB</span>
-              <span>PORTFOLIO</span>
-            </div>
-
-            <h3>Personal Portfolio</h3>
-
-            <p>
-              A responsive personal website presenting my background,
-              developing skills, projects, and contact information.
-            </p>
-
-            <div class="project-tags">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-            </div>
-          </article>
         </div>
-      </div>
+
     </section>
 
-    <!-- RESUME -->
-    <section id="resume" class="section">
-      <div class="container">
-        <p class="section-label">BACKGROUND &amp; EXPERIENCE</p>
-        <h2 class="section-heading">Resume <span>Overview</span></h2>
 
-        <div class="resume-sheet">
-          <div class="resume-header">
-            <div>
-              <p class="resume-overline">CURRICULUM VITAE</p>
-              <h3>EARL LLOYD BALTERO PENASO</h3>
-              <p class="resume-title">Aspiring Web Developer</p>
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+
+        <p class="section-label">MY RECENT WORK</p>
+
+        <h2>Featured <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+
+                <h3>Lucky Crate</h3>
+
+                <p>
+                    An Android application featuring user registration,
+                    login, and authentication using Firebase.
+                </p>
+
+                <span>Java · Android Studio · Firebase</span>
+
             </div>
 
-            <a class="resume-download"
-               href="Earl_Penaso_Resume.pdf"
-               target="_blank"
-               rel="noopener noreferrer">
-              View Full PDF <span aria-hidden="true">↗</span>
-            </a>
-          </div>
+            <div class="project-card">
 
-          <div class="resume-rule"></div>
+                <h3>Personal Portfolio</h3>
 
-          <div class="resume-columns">
-            <div>
-              <h4>PROFILE</h4>
-              <p>
-                Aspiring developer interested in programming, web development,
-                and cybersecurity. Eager to continue learning and apply
-                technical knowledge through practical projects.
-              </p>
+                <p>
+                    A personal website showcasing my background,
+                    technical skills, and information about me.
+                </p>
+
+                <span>HTML · CSS · JavaScript</span>
+
             </div>
 
-            <div>
-              <h4>EDUCATION</h4>
-              <p class="resume-muted">Filamer Christian University</p>
-              <p>Graduate</p>
-            </div>
-
-            <div>
-              <h4>TECHNICAL SKILLS</h4>
-              <ul class="resume-skills">
-                <li>HTML &amp; CSS</li>
-                <li>Java</li>
-                <li>C++</li>
-                <li>JavaScript</li>
-                <li>Android Studio</li>
-                <li>Firebase</li>
-              </ul>
-            </div>
-
-            <div>
-              <h4>CAREER INTEREST</h4>
-              <p>
-                Web development, software development, and ethical cybersecurity.
-              </p>
-            </div>
-          </div>
-
-          <p class="resume-note">
-            This overview contains the details currently provided. Add your
-            exact degree, dates, certifications, and experience to your PDF
-            resume when applicable.
-          </p>
         </div>
-      </div>
+
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section section-alt">
-      <div class="container contact-inner">
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+
         <p class="section-label">LET'S CONNECT</p>
-        <h2 class="section-heading">Get In <span>Touch</span></h2>
 
-        <p class="section-description">
-          Have a question or would like to connect? Feel free to reach out.
+        <h2>Get In <span>Touch</span></h2>
+
+        <p class="contact-description">
+            Any concerns?
+            I'd love to hear from you!
         </p>
 
         <div class="contact-buttons">
-          <a href="mailto:earllloyd.penaso@hcdc.edu.ph"
-             class="primary-button">Email Me</a>
 
-          <a href="https://github.com/earllloydpenaso-hub"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="secondary-button">GitHub</a>
+            <a
+                href="mailto:earllloyd.penaso@hcdc.edu.ph"
+                class="primary-button"
+            >
+                Email Me
+            </a>
 
-          <a href="https://www.facebook.com/rstrct.06/"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="secondary-button">Facebook</a>
+            <a
+                href="https://github.com/earllloydpenaso-hub"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="secondary-button"
+            >
+                GitHub
+            </a>
+
+            <a
+                href="https://www.facebook.com/rstrct.06/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="secondary-button"
+            >
+                Facebook
+            </a>
+
         </div>
-      </div>
+
     </section>
-  </main>
 
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a class="logo" href="#home">EP<span>.</span></a>
-      <p>© 2026 Earl Penaso. All Rights Reserved.</p>
-    </div>
-  </footer>
 
-  <script src="script.js"></script>
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Earl Penaso. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
 </body>
 </html>
