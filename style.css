@@ -472,3 +472,156 @@ footer {
     transform: translateY(-5px);
     box-shadow: 0 8px 25px rgba(168, 85, 247, 0.3);
 }
+
+/* =========================================
+   LIGHT AND DARK MODE
+========================================= */
+
+/* Theme variables */
+:root {
+    --accent: #a855f7;
+    --background: #0b0b0f;
+    --card: #15151d;
+    --text-muted: #a1a1aa;
+    --text: #ffffff;
+    --surface: #111116;
+    --border: #252530;
+    --header-bg: rgba(11, 11, 15, 0.9);
+}
+
+/* Light theme colors */
+body.light-mode {
+    --background: #f8f9ff;
+    --card: #ffffff;
+    --text-muted: #5b6070;
+    --text: #1e1e2f;
+    --surface: #eef0f7;
+    --border: #e0e3ec;
+    --header-bg: rgba(248, 249, 255, 0.92);
+}
+
+/* Apply theme colors */
+body {
+    background: var(--background);
+    color: var(--text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header {
+    background: var(--header-bg);
+    border-bottom-color: var(--border);
+}
+
+.logo {
+    color: var(--text);
+}
+
+.nav-links a {
+    color: var(--text-muted);
+}
+
+.nav-button {
+    color: var(--text);
+}
+
+.about,
+.projects {
+    background: var(--surface);
+}
+
+.skills,
+.contact {
+    background: var(--background);
+}
+
+.skill-card,
+.project-card {
+    background: var(--card);
+    border-color: var(--border);
+}
+
+.project-card h3 {
+    color: var(--text);
+}
+
+.secondary-button {
+    color: var(--text);
+    border-color: var(--border);
+}
+
+footer {
+    border-top-color: var(--border);
+    background: var(--background);
+}
+
+/* Smooth theme transition */
+header,
+.about,
+.skills,
+.projects,
+.contact,
+.skill-card,
+.project-card,
+footer,
+.secondary-button {
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* Theme toggle button */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.theme-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 14px;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    background: transparent;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+}
+
+.theme-icon {
+    font-size: 17px;
+}
+
+.theme-label {
+    font-weight: 600;
+}
+
+/* Mobile navigation */
+@media (max-width: 768px) {
+    .nav-actions {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .nav-button {
+        display: inline-block;
+    }
+}
+
+@media (max-width: 450px) {
+    .theme-toggle {
+        padding: 7px 10px;
+        font-size: 12px;
+    }
+}
+
